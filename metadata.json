@@ -1,0 +1,6 @@
+{
+  "name": "Photo Print Layout Studio",
+  "description": "Phần mềm dàn trang in ảnh chuyên nghiệp dành cho tiệm in ảnh chuẩn kích thước milimet (mm) và xuất file 300 DPI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
